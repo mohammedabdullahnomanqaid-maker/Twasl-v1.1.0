@@ -22,10 +22,32 @@ The system focuses heavily on data resilience, robust error handling, and replac
 ### ⚡ Field Fluidity
 - **Streamlined Workflow:** Transitions heavy paper-based coordination overhead into smooth digital interactions, preserving valuable time for field execution and teamwork.
 ---
-## <a id="screenshots"></a>Screenshots
-Main Interface
-![Main Interface](screenshots/main.png)
+##  📸 <a id="screenshots"></a>Screenshots
+
+<details>
+<summary><strong>View Screenshots</strong></summary>
+
+<br>
+
+### 🏠 Start
+
+<img src="Screenshots/Start.png" alt="Start" width="800">
+
+### 👨‍🎓 Student Management
+
+<img src="Screenshots/Student-Management.png" alt="Student Management" width="800">
+
+### 👨‍⚕️ Doctor Info
+
+<img src="Screenshots/Doctor-Info.png" alt="Doctor Info" width="800">
+
+### 👨‍💻 Developer Info
+
+<img src="Screenshots/Devloper-info.png" alt="Developer Info" width="800">
+
+</details>
 ---
+
 ## <a id="architecture--design"></a>Architecture & Design
 - **Reliability-Centric Architecture:** Designed with a core focus on fault tolerance, automated backups, and defensive programming practices to safeguard user entries and guarantee administrative continuity.
 ---
