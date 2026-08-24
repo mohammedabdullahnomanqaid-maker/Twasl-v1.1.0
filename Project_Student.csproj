@@ -1,0 +1,176 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{1C5CB724-8E66-4802-8DC6-A40C88CC5C6F}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Project_Student</RootNamespace>
+    <AssemblyName>Project_Student</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>fromSplash.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="clsUI.cs" />
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmAboutDev.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAboutDev.Designer.cs">
+      <DependentUpon>frmAboutDev.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmAboutDr.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAboutDr.Designer.cs">
+      <DependentUpon>frmAboutDr.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmSplash.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmSplash.Designer.cs">
+      <DependentUpon>frmSplash.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAboutDev.resx">
+      <DependentUpon>frmAboutDev.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAboutDr.resx">
+      <DependentUpon>frmAboutDr.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmSplash.resx">
+      <DependentUpon>frmSplash.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\taiz-university.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\addIcon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\deleteIcon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\editIcon.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\femal.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\male.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Taiz_University_Navy.png" />
+    <None Include="Resources\Taiz_University_white.png" />
+    <None Include="Resources\settingIcon.png" />
+    <None Include="Resources\ApplicationIcon.png" />
+    <None Include="Resources\ApplicationIcon1.png" />
+    <None Include="Resources\telgram.png" />
+    <None Include="Resources\instgram.png" />
+    <None Include="Resources\whatsapp.png" />
+    <None Include="Resources\linkedin.png" />
+    <None Include="Resources\github.png" />
+    <None Include="Resources\MainIcon.png" />
+    <None Include="Resources\Wallpaper.png" />
+    <None Include="Resources\DrIconN.png" />
+    <None Include="Resources\DrIconW.png" />
+    <None Include="Resources\Dr.AizAldain.jpg" />
+    <None Include="Resources\canva-contact-information-icon-MAFKu7RkgrM.png" />
+    <None Include="Resources\images %2813%29.png" />
+    <None Include="Resources\1876966-200.png" />
+    <None Include="Resources\TaizIcon.png" />
+    <None Include="Resources\SettingIcon %282%29.png" />
+    <None Include="Resources\whatsapp %282%29.png" />
+    <None Include="Resources\Fisbook.png" />
+    <None Include="Resources\Tlegram.png" />
+    <None Include="Resources\about.png" />
+    <None Include="Resources\comunicate.png" />
+    <None Include="Resources\Skills.png" />
+    <None Include="Resources\instgram %282%29.png" />
+    <None Include="Resources\wallpaperComunicate.png" />
+    <None Include="Resources\fromSplash.ico" />
+    <Content Include="fromSplash.ico" />
+    <None Include="Resources\whatsappWhite.png" />
+    <None Include="Resources\telegramWhite.png" />
+    <None Include="Resources\facebookWhite.jpg" />
+    <None Include="Resources\job.png" />
+    <None Include="Resources\location.png" />
+    <None Include="Resources\graduate.png" />
+    <None Include="Resources\under.jpg" />
+    <None Include="Resources\up.png" />
+    <None Include="Resources\under.png" />
+    <None Include="Resources\settingWhite.png" />
+    <Content Include="Universityico.ico" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
