@@ -259,47 +259,40 @@ Visual Studio| Development environment
 
 ---
 
-📁 Project Structure
+## 📁 Project Structure
 
-Twasl-v1.1.0/
-│
-├── Properties/
-│
-├── Resources/
-│
-├── Screenshots/
-│   ├── Devloper-info.png
-│   ├── Doctor-Info.png
-│   ├── Start.png
-│   └── Student-Management.png
-│
-├── App.config
-├── Form1.Designer.cs
-├── Form1.cs
-├── Form1.resx
-│
-├── Program.cs
-├── Project_Student.csproj
-├── Project_Student.sln
-│
-├── clsUI.cs
-│
-├── frmAboutDev.Designer.cs
-├── frmAboutDev.cs
-├── frmAboutDev.resx
-│
-├── frmAboutDr.Designer.cs
-├── frmAboutDr.cs
-├── frmAboutDr.resx
-│
-├── frmSplash.Designer.cs
-├── frmSplash.cs
-├── frmSplash.resx
-│
-├── Universityico.ico
-├── fromSplash.ico
-└── README.md
-
+    Twasl-v1.1.0/
+    │
+    ├── 📂 Properties/
+    ├── 📂 Resources/
+    ├── 📂 Screenshots/
+    │   ├── Start.png
+    │   ├── Student-Management.png
+    │   ├── Doctor-Info.png
+    │   └── Devloper-info.png
+    │
+    ├── Form1.cs
+    ├── Form1.Designer.cs
+    ├── Form1.resx
+    │
+    ├── frmAboutDev.cs
+    ├── frmAboutDev.Designer.cs
+    ├── frmAboutDev.resx
+    │
+    ├── frmAboutDr.cs
+    ├── frmAboutDr.Designer.cs
+    ├── frmAboutDr.resx
+    │
+    ├── frmSplash.cs
+    ├── frmSplash.Designer.cs
+    ├── frmSplash.resx
+    │
+    ├── clsUI.cs
+    ├── Program.cs
+    ├── App.config
+    │
+    ├── Project_Student.csproj
+    └── Project_Student.sln
 ---
 
 📅 Project Timeline
