@@ -1,114 +1,160 @@
-💬 Twasl — v1.1.0
+# 💬 Twasl — v1.1.0
 
 <p align="center">
   <img src="Screenshots/Start.png" alt="Twasl Dashboard" width="900">
-</p><h3 align="center">Student Records & Management System</h3><p align="center">
-  A desktop application built with C# and Windows Forms for managing student records through a simple and interactive interface.
-</p>---
+</p>
 
-📋 Table of Contents
+<p align="center">
+  <strong>Student Records & Management Desktop Application</strong>
+  <br>
+  <sub>Built with C# & Windows Forms</sub>
+</p>
 
-- "Overview" (#-overview)
-- "Key Features" (#-key-features)
-- "Application Workflow" (#-application-workflow)
-- "Data Management" (#-data-management)
-- "User Interface" (#-user-interface)
-- "Screenshots" (#-screenshots)
-- "Technologies" (#-technologies)
-- "Project Structure" (#-project-structure)
-- "Project Timeline" (#-project-timeline)
-- "Version" (#-version)
-- "Acknowledgments" (#-acknowledgments)
-- "Author" (#-author)
-
----
-
-📌 Overview
-
-Twasl v1.1.0 is a desktop student management application developed using C# and Windows Forms.
-
-The application provides an interface for adding, viewing, searching, editing, and deleting student records while displaying the selected student's information in a dedicated details area.
-
-Student records are stored locally in a text file, with a backup copy maintained by the application.
-
-The project also includes additional interfaces for viewing information about the doctor and developer.
+<p align="center">
+  <a href="#-overview">Overview</a>
+  •
+  <a href="#-features">Features</a>
+  •
+  <a href="#-screenshots">Screenshots</a>
+  •
+  <a href="#-technology">Technology</a>
+  •
+  <a href="#-timeline">Timeline</a>
+</p>
 
 ---
 
-✨ Key Features
+## 📌 Overview
 
-👨‍🎓 Student Management
+**Twasl v1.1.0** is a Windows Forms desktop application for managing student records through a simple and interactive interface.
 
-The application provides the following student record operations:
-
-- Add new student records.
-- Edit existing student records.
-- Delete selected student records.
-- Display the number of registered students.
-- Display selected student information.
-
-Student records include:
-
-- ID
-- Name
-- Skills
-- Gender
-- Registration Date
-
-These fields are stored and displayed through the application's student management interface.
+The application provides tools for adding, editing, deleting, searching, and displaying student information, with local text-file storage and a backup mechanism.
 
 ---
 
-🔎 Student Search
+## ✨ Features
 
-The application provides a search function that searches student records using:
-
-- Student Name
-- Skills
-
-The matching records are then displayed in the student list.
-
----
-
-🗂️ Multiple List Views
-
-The student list can be displayed using different "ListView" modes:
-
-- Details
-- List
-- Tile
-- Small Icons
-- Large Icons
-
-The view can be changed through the available view selection control.
+| | Feature | Description |
+|---|---|---|
+| 👨‍🎓 | **Student Management** | Add, edit, delete, and display student records. |
+| 🔎 | **Search** | Search students by name or skills. |
+| 💾 | **Local Storage** | Store student records in text files with a backup file. |
+| 🗂️ | **List Views** | Display records using different `ListView` modes. |
+| 🕒 | **Live Clock** | Display the current time through a Windows Forms Timer. |
+| 👤 | **Student Details** | Display the selected student's information and image. |
+| 👨‍⚕️ | **Doctor Info** | Dedicated interface for doctor information. |
+| 👨‍💻 | **Developer Info** | Dedicated interface for developer information and links. |
 
 ---
 
-💾 Local Data Storage
+## 🖼️ Screenshots
 
-Student information is stored locally using text files.
+<details>
+<summary><strong>🏠 Start</strong></summary>
 
-The application uses:
+<br>
 
-- "Stuent.text" for the main student data.
-- "Backup_Stuent.text" for the backup copy.
+<p align="center">
+  <img src="Screenshots/Start.png" alt="Twasl Start" width="850">
+</p>
 
-When records are saved or updated, the backup file is also updated.
+</details>
+
+<details>
+<summary><strong>👨‍🎓 Student Management</strong></summary>
+
+<br>
+
+<p align="center">
+  <img src="Screenshots/Student-Management.png" alt="Student Management" width="850">
+</p>
+
+</details>
+
+<details>
+<summary><strong>👨‍⚕️ Doctor Info</strong></summary>
+
+<br>
+
+<p align="center">
+  <img src="Screenshots/Doctor-Info.png" alt="Doctor Information" width="850">
+</p>
+
+</details>
+
+<details>
+<summary><strong>👨‍💻 Developer Info</strong></summary>
+
+<br>
+
+<p align="center">
+  <img src="Screenshots/Devloper-info.png" alt="Developer Information" width="850">
+</p>
+
+</details>
 
 ---
 
-🕒 Live Clock
+## ⚙️ Technology
 
-The main interface includes a live clock that is updated using a Windows Forms Timer.
-
-The displayed time is refreshed periodically while the application is running.
+| Technology | Used For |
+|---|---|
+| **C#** | Application development |
+| **Windows Forms** | Desktop UI |
+| **ListView** | Student records display |
+| **Timer** | Live clock |
+| **Text Files** | Local data storage |
 
 ---
 
-👤 Student Details Card
+## 📁 Project Structure
 
-When a student is selected, the application displays the student's information in the details area, including:
+    Twasl-v1.1.0/
+    ├── Properties/
+    ├── Resources/
+    ├── Screenshots/
+    │   ├── Start.png
+    │   ├── Student-Management.png
+    │   ├── Doctor-Info.png
+    │   └── Devloper-info.png
+    │
+    ├── Form1.cs
+    ├── clsUI.cs
+    ├── frmAboutDev.cs
+    ├── frmAboutDr.cs
+    ├── frmSplash.cs
+    ├── Program.cs
+    ├── App.config
+    ├── Project_Student.csproj
+    └── Project_Student.sln
 
+---
+
+## 📅 Timeline
+
+**Started:** `2026/04/17`  
+**Completed:** `2026/04/23`  
+**Duration:** `7 Days`
+
+---
+
+## 📦 Version
+
+**v1.1.0**
+
+---
+
+## 👨‍💻 Author
+
+**Mohammed Abdullah Noman Qaid Mohammed**
+
+---
+
+<p align="center">
+  <strong>💬 Twasl</strong>
+  <br>
+  <sub>Simple Interface • Practical Solution • C# WinForms</sub>
+</p>
 - ID
 - Name
 - Skills
